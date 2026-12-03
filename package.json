@@ -1,0 +1,7 @@
+{
+  "name": "spdx-multiple-dependencies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SPDX SBOM export dry-run fixture",
+  "dependencies": { "@types/lodash": "4.14.202", "caniuse-lite": "1.0.30001600", "dayjs": "1.11.10", "lodash": "4.17.21", "ms": "2.1.3" }
+}
